@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <main>
       <section className="relative overflow-hidden bg-ink text-white">
-        <div className="hero absolute inset-0 bg-cover bg-center opacity-30" style={{ backgroundImage: 'url(/images/img1.jpg)' }} />
+        <div className="hero absolute inset-0 bg-cover bg-center opacity-30" style={{ backgroundImage: 'url(/images/img1.jpeg)' }} />
         <div className="rise relative mx-auto max-w-5xl px-6 py-24 text-center">
           <p className="text-xl font-extrabold uppercase tracking-wide text-sun md:text-3xl">Narayanpur Bipader Bondhu Welfare Society</p>
           <h1 className="mt-5 text-5xl font-extrabold md:text-7xl">A friend in times of need</h1>

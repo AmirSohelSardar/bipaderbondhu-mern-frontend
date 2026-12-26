@@ -5,7 +5,7 @@ import { Split, Faq } from '../../components/Sections';
 export const metadata = { title: 'Contact us | Bipader Bondhu', description: 'Call, WhatsApp, email or visit Bipader Bondhu in Narayanpur, Nadia.' };
 export default function Contact() {
   return (<main className="mx-auto max-w-6xl px-4 py-8">
-    <Hero title="We are here to listen" line="Ask for help, offer support or simply say hello. Every message is welcome." img="img1.jpg" />
+    <Hero title="We are here to listen" line="Ask for help, offer support or simply say hello. Every message is welcome." img="img1.jpeg" />
     <Cards title="Reach us directly" items={[['📞', 'Call us', <a key="c" href="tel:+919733725202">+91 97337 25202. For an urgent blood requirement, calling is quickest.</a>], ['💬', 'WhatsApp', <a key="w" href="https://wa.me/919733725202">Send us a message with your name, place and what you need. Tap to start.</a>], ['✉️', 'Email', <a key="e" className="break-all" href="mailto:narayanpurbipaderbondhu@gmail.com">narayanpurbipaderbondhu@gmail.com</a>]]} />
     <section className="mt-16 grid gap-8 lg:grid-cols-2">
       <div><h2 className="text-3xl font-extrabold">Write to us</h2><p className="mt-2 text-lg">Tell us what has happened and how we can reach you. For a blood request, include the blood group, hospital and date needed.</p><Form url="/api/contact" label="Send message" done="Thank you. Your message has been sent." fields={[['name', 'text', 'Your name'], ['email', 'email', 'Your email'], ['message', 'textarea', 'Your message and phone number']]} /></div>
