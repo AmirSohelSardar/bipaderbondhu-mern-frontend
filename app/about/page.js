@@ -6,7 +6,7 @@ export const metadata = { title: 'About us | Bipader Bondhu', description: 'The 
 export default function About() {
   return (<main className="mx-auto max-w-6xl px-4 py-8">
     <Hero title="About our society" line="A friend in times of danger. That is our name, and our promise." img="img1.jpeg" />
-    <Split img="img1.jpg" alt="Members standing together at a medical college and hospital" title="How it began">
+    <Split img="img1.jpeg" alt="Members standing together at a medical college and hospital" title="How it began">
       <p>Narayanpur Bipader Bondhu Welfare Society has been serving since 2020 from Narayanpur in Nadia, West Bengal. It grew from a simple belief: when trouble arrives, the people nearby can make the greatest difference.</p>
       <p>An illness, an accident or a sudden loss can leave a family with nowhere to turn. A neighbour who knows whom to call, or who is willing to give blood, can change what happens next.</p></Split>
     <Split flip img="img10.jpg" alt="A certificate being presented at a blood donation camp" title="Registered and accountable">
