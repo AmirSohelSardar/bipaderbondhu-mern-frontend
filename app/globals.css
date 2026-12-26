@@ -49,3 +49,29 @@ body{overflow-wrap:anywhere;overflow-x:hidden}main p,main h1,main h2,main h3,li{
 .sign-block{display:inline-block;text-align:center;line-height:1.1}.sign-block img{display:block;height:11mm;margin:auto;object-fit:contain}.sign-block i{display:block;font:italic 18pt cursive}.sign-block small{display:block;border-top:.3mm solid;font:9pt sans-serif;min-width:45mm}
 .idcard dl{margin-top:.5mm}.idcard dl div{display:flex;gap:1mm;border-bottom:.15mm solid #dce5ee}.idcard dt{width:11mm;flex:none;font-weight:700;color:#006d9d}.idcard dd{min-width:0}
 .idcard .foot{border-top:.2mm solid #dce5ee}.idcard .tag{color:#082354;font-weight:800}.idcard .sign-block img{height:5mm}.idcard .sign-block i{font-size:8pt}.idcard .sign-block small{font-size:5pt;min-width:20mm}
+
+/* Admin panel: mobile layout only */
+@media screen and (max-width: 1023px) {
+  .adminshell main { padding: 1rem; }
+  .adminshell h1 { font-size: 1.6rem; line-height: 2rem; }
+  .adminshell .btn { white-space: nowrap; }
+
+  /* Tables: readable columns, swipe sideways */
+  .adminshell table { min-width: 900px; }
+  .adminshell th,
+  .adminshell td {
+    padding: 0.6rem;
+    overflow-wrap: normal;
+    word-break: normal;
+    vertical-align: middle;
+  }
+  .adminshell th,
+  .adminshell td button { white-space: nowrap; }
+
+  /* Blog and list cards: buttons move below the title */
+  .adminshell main .flex.items-center.rounded-2xl { flex-wrap: wrap; }
+  .adminshell main .flex.items-center.rounded-2xl > .flex-1 {
+    flex-basis: calc(100% - 4rem);
+    min-width: 0;
+  }
+}
