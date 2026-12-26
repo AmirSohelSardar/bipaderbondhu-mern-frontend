@@ -5,7 +5,7 @@ export const metadata = { title: 'Daily activities | Bipader Bondhu', descriptio
 export default function Activities() {
   return (<main className="mx-auto max-w-6xl px-4 py-8">
     <Hero title="Our daily activities" line="Small acts, done together and done again, change lives." img="img6.jpg" />
-    <Split img="img3.jpg" alt="A volunteer donating blood at a camp" title="Blood donation">
+    <Split img="img3.jpeg" alt="A volunteer donating blood at a camp" title="Blood donation">
       <p>Blood cannot be manufactured. Patients facing surgery, accidents, childbirth complications and conditions such as thalassaemia depend on people who choose to give.</p>
       <p>We encourage healthy neighbours to donate, help connect donors with those who need blood, and thank every donor with a certificate that can be verified online.</p></Split>
     <Split flip img="img8.jpg" alt="Volunteers handing out relief items in a village" title="Relief at the doorstep">
